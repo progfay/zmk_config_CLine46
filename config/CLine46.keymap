@@ -100,14 +100,6 @@
             layers = <0 1 2>;
         };
 
-        // A + S -> left ctrl
-        combo_lctrl {
-            timeout-ms = <50>;
-            key-positions = <13 14>;
-            bindings = <&kp LCTRL>;
-            layers = <0 1 2>;
-        };
-
         // Fn + 右隣 -> ctrl+alt+z (音声入力)
         combo_voice {
             timeout-ms = <50>;
@@ -155,7 +147,7 @@
             display-name = "Arrow";
             bindings = <
 &trans  &trans  &trans  &trans  &trans     &trans                        &trans    &trans    &trans  &trans     &trans     &trans
-&trans  &trans  &trans  &trans  &mkp LCLK  &mkp RCLK                     &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans     &trans
+&trans  &trans  &trans  &trans  &trans     &trans                        &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans     &trans
 &trans  &trans  &trans  &trans  &trans     &trans                        &trans    &trans    &trans  &trans     &trans     &trans
         &trans  &trans  &trans  &trans     &trans      &trans    &trans  &trans                          &trans     &trans
             >;
