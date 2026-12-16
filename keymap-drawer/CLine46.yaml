@@ -111,8 +111,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - L Click
-  - R Click
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - ←
   - ↓
   - ↑
@@ -191,9 +191,6 @@ layers:
 combos:
 - p: [20, 21]
   k: ⌫
-  l: [Base, Num, Arrow]
-- p: [13, 14]
-  k: ⌃
   l: [Base, Num, Arrow]
 - p: [36, 37]
   k: 🎙︎
