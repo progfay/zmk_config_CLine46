@@ -43,7 +43,7 @@ layers:
   - ⌥
   - {t: LANG2, h: LGUI}
   - {t: ␣, h: Num}
-  - ⏎
+  - {t: ⏎, h: ⇧}
   - {t: LANG1, h: Arrow}
   - '-'
   - '='
