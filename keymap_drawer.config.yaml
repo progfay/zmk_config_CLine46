@@ -23,10 +23,10 @@ parse_config:
 
     "&enter_morph": { t: "⏎", h: "Num" }
     "&q_morph": { t: "q", h: "⎋" }
-    "&h_morph": { t: "h", h: "←" }
-    "&j_morph": { t: "j", h: "↓" }
-    "&k_morph": { t: "k", h: "↑" }
-    "&l_morph": { t: "l", h: "→" }
+    "&h_morph": "h"
+    "&j_morph": "j"
+    "&k_morph": "k"
+    "&l_morph": "l"
 
     "&mkp LCLK": "L Click"
     "&mkp RCLK": "R Click"
