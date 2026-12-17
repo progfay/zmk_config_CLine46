@@ -135,9 +135,9 @@
             display-name = "Num";
             bindings = <
 &kp GRAVE  &kp N1  &kp N2  &kp N3  &kp N4     &kp N5                             &kp N6    &kp N7          &kp N8        &kp N9    &kp N0    &trans
-&trans     &kp N4  &kp N5  &kp N6  &mkp LCLK  &mkp RCLK                          &trans    &kp N4          &kp N5        &kp N6    &kp SQT   &trans
-&trans     &kp N7  &kp N8  &kp N9  &kp LBKT   &kp RBKT                           &kp N0    &kp N1          &kp N2        &kp N3    &kp BSLH  &trans
-           &trans  &kp N0  &trans  &trans     &trans     &trans      &trans      &trans                                  &trans    &trans
+&trans     &trans  &trans  &trans  &mkp LCLK  &mkp RCLK                          &trans    &kp N4          &kp N5        &kp N6    &kp SQT   &trans
+&trans     &trans  &trans  &trans  &kp LBKT   &kp RBKT                           &kp N0    &kp N1          &kp N2        &kp N3    &kp BSLH  &trans
+           &trans  &trans  &trans  &trans     &trans     &trans      &trans      &trans                                  &trans    &trans
             >;
         };
 
