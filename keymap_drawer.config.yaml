@@ -22,11 +22,11 @@ parse_config:
     "&lt 1 SPACE": { t: "␣", h: "Num" }
 
     "&enter_morph": "⏎"
-    "&q_morph": { t: "q", h: "⎋" }
-    "&h_morph": "h"
-    "&j_morph": "j"
-    "&k_morph": "k"
-    "&l_morph": "l"
+    "&q_morph": { t: "Q", h: "⎋" }
+    "&h_morph": "H"
+    "&j_morph": "J"
+    "&k_morph": "K"
+    "&l_morph": "L"
 
     "&mkp LCLK": "L Click"
     "&mkp RCLK": "R Click"
