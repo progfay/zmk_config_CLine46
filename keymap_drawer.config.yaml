@@ -21,7 +21,7 @@ parse_config:
 
     "&lt 1 SPACE": { t: "␣", h: "Num" }
 
-    "&enter_morph": "⏎"
+    "&enter_morph": { t: "⏎", h: "⇧" }
     "&q_morph": { t: "Q", h: "⎋" }
     "&h_morph": "H"
     "&j_morph": "J"
