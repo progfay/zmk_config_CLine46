@@ -100,6 +100,14 @@
             layers = <0 1 2>;
         };
 
+        // Q + W -> tab
+        combo_tab {
+            timeout-ms = <50>;
+            key-positions = <1 2>;
+            bindings = <&kp TAB>;
+            layers = <0>;
+        };
+
         // Fn + 右隣 -> ctrl+alt+z (音声入力)
         combo_voice {
             timeout-ms = <50>;
