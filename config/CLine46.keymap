@@ -75,7 +75,7 @@
         enter_morph: enter_morph {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&lt 1 ENTER>, <&kp SPACE>;
+            bindings = <&kp ENTER>, <&kp SPACE>;
             mods = <(MOD_LALT)>;
             keep-mods = <(MOD_LALT)>;
         };
